@@ -1,0 +1,7 @@
+#########time complexity and memory complexity################
+if time and space minimum in the device is more usable
+
+finding time and memory complexity
+
+ 
+
